@@ -3,7 +3,7 @@
 		{
 			"cpe": {
 				"deprecated": false,
-				"cpeName": "cpe:2.3:a:3com:3cdaemon:-:*:*:*:*:*:*:*",
+				"cpeName": "cpe:2.3:a:3com:3cddaemon:-:*:*:*:*:*:*:*",
 				"titles": [
 					{
 						"title": "Testversion3",
