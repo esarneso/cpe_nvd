@@ -1,0 +1,40 @@
+{
+	"products": [
+		{
+			"cpe": {
+				"deprecated": false,
+				"cpeName": "cpe:2.3:a:cal:cal.com:4.8.10:*:*:*:*:*:*:*",
+				"titles": [
+					{
+						"title": "Testversion3",
+						"lang": "en"
+					}
+				],
+				"refs": [
+					{
+						"ref": "https://nvd.nist.gov",
+						"type": "Advisory"
+					}
+				]
+			}
+		},
+		{
+			"cpe": {
+				"deprecated": false,
+				"cpeName": "cpe:2.3:a:abc123:ddd:1:*:*:*:*:*:*:*",
+				"titles": [
+					{
+						"title": "ABC 123 1.0",
+						"lang": "en"
+					}
+				],
+				"refs": [
+					{
+						"ref": "https://nvd.nist.gov",
+						"type": "Advisory"
+					}
+				]
+			}
+		}
+	]
+}

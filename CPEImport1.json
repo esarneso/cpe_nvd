@@ -1,0 +1,22 @@
+{
+	"products": [
+		{
+			"cpe": {
+				"deprecated": false,
+				"cpeName": "cpe:2.3:a:3com:3cdaemon:-:*:*:*:*:*:*:*",
+				"titles": [
+					{
+						"title": "Testversion3",
+						"lang": "en"
+					}
+				],
+				"refs": [
+					{
+						"ref": "https://nvd.nist.gov",
+						"type": "Advisory"
+					}
+				]
+			}
+		}
+			]
+}
