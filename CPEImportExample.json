@@ -3,10 +3,10 @@
 		{
 			"cpe": {
 				"deprecated": false,
-				"cpeName": "cpe:2.3:a:pie:calcom:4.8.10:*:*:*:*:*:*:*",
+				"cpeName": "cpe:2.3:a:pieabc:calcom:4.8.10:*:*:*:*:*:*:*",
 				"titles": [
 					{
-						"title": "Pie Testversion3",
+						"title": "Pie ABC Testversion3",
 						"lang": "en"
 					}
 				],
@@ -21,10 +21,10 @@
 		{
 			"cpe": {
 				"deprecated": false,
-				"cpeName": "cpe:2.3:a:apple:ddd:1:*:*:*:*:*:*:*",
+				"cpeName": "cpe:2.3:a:app:ddd:1:*:*:*:*:*:*:*",
 				"titles": [
 					{
-						"title": "Apple DDD 1.0",
+						"title": "App DDD 1.0",
 						"lang": "en"
 					}
 				],
