@@ -3,7 +3,7 @@
 		{
 			"cpe": {
 				"deprecated": false,
-				"cpeName": "cpe:2.3:a:ffgdbc:calcom:4.8.10:*:*:*:*:*:*:*",
+			    "cpeName": "cpe:2.3:a:ffmdbc:calcom:4.8.10:*:*:*:*:*:*:*",
 				"titles": [
 					{
 						"title": "FFF ABC Testversion3",
