@@ -1,0 +1,40 @@
+{
+	"products": [
+		{
+			"cpe": {
+				"deprecated": false,
+				"cpeName": "cpe:2.3:a:ffgdbc:calcom:4.8.10:*:*:*:*:*:*:*",
+				"titles": [
+					{
+						"title": "FFF ABC Testversion3",
+						"lang": "en"
+					}
+				],
+				"refs": [
+					{
+						"ref": "https://nvd.nist.gov",
+						"type": "Advisory"
+					}
+				]
+			}
+		},
+		{
+			"cpe": {
+				"deprecated": false,
+				"cpeName": "cpe:2.3:a:ajoeboe:ddd:1:*:*:*:*:*:*:*",
+				"titles": [
+					{
+						"title": "AppJoe DDD 1.0",
+						"lang": "en"
+					}
+				],
+				"refs": [
+					{
+						"ref": "https://nvd.nist.gov",
+						"type": "Advisory"
+					}
+				]
+			}
+		}
+	]
+}
