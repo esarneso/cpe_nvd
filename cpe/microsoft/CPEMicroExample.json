@@ -1,0 +1,40 @@
+{
+	"products": [
+		{
+			"cpe": {
+				"deprecated": false,
+				"cpeName": "cpe:2.3:a:microsoft:calcom:4.8.10:*:*:*:*:*:*:*",
+				"titles": [
+					{
+						"title": "Microsoft ABC Testversion3",
+						"lang": "en"
+					}
+				],
+				"refs": [
+					{
+						"ref": "https://nvd.nist.gov",
+						"type": "Advisory"
+					}
+				]
+			}
+		},
+		{
+			"cpe": {
+				"deprecated": false,
+				"cpeName": "cpe:2.3:a:microsoft:ddd:1:*:*:*:*:*:*:*",
+				"titles": [
+					{
+						"title": "Microsoft DDD 1.0",
+						"lang": "en"
+					}
+				],
+				"refs": [
+					{
+						"ref": "https://nvd.nist.gov",
+						"type": "Advisory"
+					}
+				]
+			}
+		}
+	]
+}
