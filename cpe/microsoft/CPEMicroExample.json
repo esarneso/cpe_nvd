@@ -3,7 +3,7 @@
 		{
 			"cpe": {
 				"deprecated": false,
-				"cpeName": "cpe:2.3:a:microsoft:calcom:4.8.10:*:*:*:*:*:*:*",
+				"cpeName": "cpe:2.3:a:microsoft:calcom:4.9.10:*:*:*:*:*:*:*",
 				"titles": [
 					{
 						"title": "Microsoft ABC Testversion3",
